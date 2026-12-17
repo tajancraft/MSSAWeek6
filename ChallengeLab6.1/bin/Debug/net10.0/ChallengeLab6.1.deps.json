@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ChallengeLab6.1/1.0.0": {
+        "runtime": {
+          "ChallengeLab6.1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ChallengeLab6.1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

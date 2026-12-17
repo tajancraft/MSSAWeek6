@@ -1,0 +1,16 @@
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\bin\Debug\net10.0\Assignment6.2.2.exe
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\bin\Debug\net10.0\Assignment6.2.2.deps.json
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\bin\Debug\net10.0\Assignment6.2.2.runtimeconfig.json
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\bin\Debug\net10.0\Assignment6.2.2.runtimeconfig.dev.json
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\bin\Debug\net10.0\Assignment6.2.2.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\bin\Debug\net10.0\Assignment6.2.2.pdb
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.AssemblyInfoInputs.cache
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.AssemblyInfo.cs
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.csproj.CoreCompileInputs.cache
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\refint\Assignment6.2.2.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.pdb
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignment6.2.2.genruntimeconfig.cache
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\ref\Assignment6.2.2.dll
+C:\Users\YK\source\repos\MSSA Assignments\MSSAWeek6\Assignment6.2.2\obj\Debug\net10.0\Assignme.B0688334.Up2Date
